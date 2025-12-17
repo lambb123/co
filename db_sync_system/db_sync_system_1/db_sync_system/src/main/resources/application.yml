@@ -1,0 +1,106 @@
+spring:
+  application:
+    name: db_sync_system
+
+  # =====================================================
+  # Mail Configuration for Sync Failure Alerts
+  # =====================================================
+  mail:
+    host: smtp.qq.com
+    port: 587
+    username: 1203659831@qq.com
+    password: wxdzxolkfqfrgbhg
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true
+            required: true
+          ssl:
+            protocols: TLSv1.2
+
+  # =====================================================
+  # JPA (Hibernate) Configuration for Multi DataSource
+  # =====================================================
+  jpa:
+    show-sql: true
+    open-in-view: false
+        # 移除全局方言配置，每个数据源会使用自己的方言
+        # dialect: org.hibernate.dialect.MySQLDialect  # 删除这行
+
+  # =====================================================
+  # Multi DataSource Configuration
+  # =====================================================
+  datasource:
+    # MySQL DataSource
+    mysql:
+      jdbc-url: jdbc:mysql://localhost:3306/db_mysql?serverTimezone=Asia/Shanghai&useSSL=false&allowPublicKeyRetrieval=true
+      username: root
+      password: 12252018
+      driver-class-name: com.mysql.cj.jdbc.Driver
+      hikari:
+        maximum-pool-size: 10
+        minimum-idle: 5
+        connection-timeout: 30000
+
+    # Oracle DataSource
+    oracle:
+      jdbc-url: jdbc:oracle:thin:@//localhost:1521/xepdb1
+      username: system
+      password: 12252018
+      driver-class-name: oracle.jdbc.OracleDriver
+      hikari:
+        maximum-pool-size: 10
+        minimum-idle: 5
+        connection-timeout: 30000
+
+    # SQL Server DataSource
+    sqlserver:
+      jdbc-url: jdbc:sqlserver://localhost:1433;databaseName=db_sqlserver;encrypt=false;trustServerCertificate=true
+      username: sa
+      password: 12252018
+      driver-class-name: com.microsoft.sqlserver.jdbc.SQLServerDriver
+      hikari:
+        maximum-pool-size: 10
+        minimum-idle: 5
+        connection-timeout: 30000
+
+  # =====================================================
+  # Async Configuration for Email Sending
+  # =====================================================
+  task:
+    execution:
+      pool:
+        core-size: 5
+        max-size: 20
+        queue-capacity: 100
+      thread-name-prefix: db-sync-task-
+
+# =====================================================
+# Logging Configuration
+# =====================================================
+logging:
+  level:
+    com.example.db_sync_system: DEBUG
+    org.springframework.jdbc.core: DEBUG
+    org.hibernate.SQL: DEBUG
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss} - %logger{36} - %msg%n"
+
+# =====================================================
+# Server Configuration
+# =====================================================
+server:
+  port: 8080
+  servlet:
+    context-path: /db-sync
+
+# =====================================================
+# Scheduled Task Configuration
+# =====================================================
+schedule:
+  sync:
+    daily: "0 0 2 * * ?"
+    hourly: "0 0 */1 * * ?"
+    enabled: true

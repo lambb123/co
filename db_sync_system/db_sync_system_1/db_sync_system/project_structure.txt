@@ -1,0 +1,104 @@
+卷 新加卷 的文件夹 PATH 列表
+卷序列号为 C699-D040
+E:.
+│  .gitattributes
+│  .gitignore
+│  HELP.md
+│  mvnw
+│  mvnw.cmd
+│  pom.xml
+│  project_structure.txt
+│  
+├─.idea
+│      .gitignore
+│      compiler.xml
+│      encodings.xml
+│      jarRepositories.xml
+│      misc.xml
+│      workspace.xml
+│      
+├─.mvn
+│  └─wrapper
+│          maven-wrapper.properties
+│          
+├─src
+│  ├─main
+│  │  ├─java
+│  │  │  └─com
+│  │  │      └─example
+│  │  │          └─db_sync_system
+│  │  │              │  DbSyncSystemApplication.java
+│  │  │              │  
+│  │  │              ├─config
+│  │  │              │      MySqlDataSourceConfig.java
+│  │  │              │      OracleDataSourceConfig.java
+│  │  │              │      SqlServerDataSourceConfig.java
+│  │  │              │      
+│  │  │              ├─controller
+│  │  │              │      QuestionController.java
+│  │  │              │      
+│  │  │              ├─entity
+│  │  │              │      Question.java
+│  │  │              │      
+│  │  │              ├─repo
+│  │  │              │  ├─mysql
+│  │  │              │  │      MySqlQuestionRepository.java
+│  │  │              │  │      
+│  │  │              │  ├─oracle
+│  │  │              │  │      OracleQuestionRepository.java
+│  │  │              │  │      
+│  │  │              │  └─sqlserver
+│  │  │              │          SqlServerQuestionRepository.java
+│  │  │              │          
+│  │  │              └─service
+│  │  │                      AbstractSyncService.java
+│  │  │                      QuestionService.java
+│  │  │                      
+│  │  └─resources
+│  │      │  application.yml
+│  │      │  
+│  │      ├─static
+│  │      └─templates
+│  └─test
+│      └─java
+│          └─com
+│              └─example
+│                  └─db_sync_system
+│                          DbSyncSystemApplicationTests.java
+│                          
+└─target
+    ├─classes
+    │  │  application.yml
+    │  │  
+    │  └─com
+    │      └─example
+    │          └─db_sync_system
+    │              │  DbSyncSystemApplication.class
+    │              │  
+    │              ├─config
+    │              │      MySqlDataSourceConfig.class
+    │              │      OracleDataSourceConfig.class
+    │              │      SqlServerDataSourceConfig.class
+    │              │      
+    │              ├─controller
+    │              │      QuestionController.class
+    │              │      
+    │              ├─entity
+    │              │      Question.class
+    │              │      
+    │              ├─repo
+    │              │  ├─mysql
+    │              │  │      MySqlQuestionRepository.class
+    │              │  │      
+    │              │  ├─oracle
+    │              │  │      OracleQuestionRepository.class
+    │              │  │      
+    │              │  └─sqlserver
+    │              │          SqlServerQuestionRepository.class
+    │              │          
+    │              └─service
+    │                      AbstractSyncService.class
+    │                      QuestionService.class
+    │                      
+    └─generated-sources
+        └─annotations

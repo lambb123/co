@@ -1,0 +1,201 @@
+2025-11-21 21:59:33 - o.a.c.c.C.[.[localhost].[/db-sync] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-11-21 21:59:33 - o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-11-21 21:59:33 - o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2025-11-21 21:59:33 - org.hibernate.SQL - 
+    select
+        q1_0.id,
+        q1_0.content,
+        q1_0.difficulty,
+        q1_0.type 
+    from
+        t_question q1_0
+Hibernate: 
+    select
+        q1_0.id,
+        q1_0.content,
+        q1_0.difficulty,
+        q1_0.type 
+    from
+        t_question q1_0
+2025-11-21 21:59:46 - org.hibernate.SQL - 
+    insert 
+    into
+        t_question
+        (content, difficulty, type) 
+    values
+        (?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        t_question
+        (content, difficulty, type) 
+    values
+        (?, ?, ?)
+2025-11-21 21:59:46 - org.hibernate.SQL - 
+    select
+        count(*) 
+    from
+        t_question q1_0 
+    where
+        q1_0.id=?
+Hibernate: 
+    select
+        count(*) 
+    from
+        t_question q1_0 
+    where
+        q1_0.id=?
+2025-11-21 21:59:46 - org.hibernate.SQL - 
+    select
+        q1_0.id,
+        q1_0.content,
+        q1_0.difficulty,
+        q1_0.type 
+    from
+        t_question q1_0 
+    where
+        q1_0.id=?
+Hibernate: 
+    select
+        q1_0.id,
+        q1_0.content,
+        q1_0.difficulty,
+        q1_0.type 
+    from
+        t_question q1_0 
+    where
+        q1_0.id=?
+2025-11-21 21:59:46 - org.hibernate.SQL - 
+    select
+        q1_0.id,
+        q1_0.content,
+        q1_0.difficulty,
+        q1_0.type 
+    from
+        t_question q1_0 
+    where
+        q1_0.id=?
+Hibernate: 
+    select
+        q1_0.id,
+        q1_0.content,
+        q1_0.difficulty,
+        q1_0.type 
+    from
+        t_question q1_0 
+    where
+        q1_0.id=?
+2025-11-21 21:59:46 - c.e.d.service.QuestionService - FAILED to sync Question 1 to MySQL: Row was updated or deleted by another transaction (or unsaved-value mapping was incorrect): [com.example.db_sync_system.entity.Question#1]
+2025-11-21 21:59:46 - org.hibernate.SQL - 
+    insert 
+    into
+        t_sync_log
+        (description, entity_id, entity_type, error_message, operation_time, operation_type, performed_by, source_database, status, sync_duration) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        t_sync_log
+        (description, entity_id, entity_type, error_message, operation_time, operation_type, performed_by, source_database, status, sync_duration) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2025-11-21 21:59:46 - c.e.d.service.QuestionService - 准备发送邮件，配置的发件人是: 1203659831@qq.com
+2025-11-21 21:59:49 - org.hibernate.SQL - 
+    insert 
+    into
+        t_sync_log
+        (description, entity_id, entity_type, error_message, operation_time, operation_type, performed_by, source_database, status, sync_duration) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        t_sync_log
+        (description, entity_id, entity_type, error_message, operation_time, operation_type, performed_by, source_database, status, sync_duration) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2025-11-21 21:59:49 - org.hibernate.SQL - 
+    select
+        count(*) 
+    from
+        t_question q1_0 
+    where
+        q1_0.id=?
+Hibernate: 
+    select
+        count(*) 
+    from
+        t_question q1_0 
+    where
+        q1_0.id=?
+2025-11-21 21:59:49 - org.hibernate.SQL - 
+    select
+        q1_0.id,
+        q1_0.content,
+        q1_0.difficulty,
+        q1_0.type 
+    from
+        t_question q1_0 
+    where
+        q1_0.id=?
+Hibernate: 
+    select
+        q1_0.id,
+        q1_0.content,
+        q1_0.difficulty,
+        q1_0.type 
+    from
+        t_question q1_0 
+    where
+        q1_0.id=?
+2025-11-21 21:59:49 - org.hibernate.SQL - 
+    select
+        q1_0.id,
+        q1_0.content,
+        q1_0.difficulty,
+        q1_0.type 
+    from
+        t_question q1_0 
+    where
+        q1_0.id=?
+Hibernate: 
+    select
+        q1_0.id,
+        q1_0.content,
+        q1_0.difficulty,
+        q1_0.type 
+    from
+        t_question q1_0 
+    where
+        q1_0.id=?
+2025-11-21 21:59:49 - c.e.d.service.QuestionService - FAILED to sync Question 1 to Oracle: Row was updated or deleted by another transaction (or unsaved-value mapping was incorrect): [com.example.db_sync_system.entity.Question#1]
+2025-11-21 21:59:49 - org.hibernate.SQL - 
+    insert 
+    into
+        t_sync_log
+        (description, entity_id, entity_type, error_message, operation_time, operation_type, performed_by, source_database, status, sync_duration) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        t_sync_log
+        (description, entity_id, entity_type, error_message, operation_time, operation_type, performed_by, source_database, status, sync_duration) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2025-11-21 21:59:49 - c.e.d.service.QuestionService - 准备发送邮件，配置的发件人是: 1203659831@qq.com
+2025-11-21 21:59:51 - org.hibernate.SQL - 
+    insert 
+    into
+        t_sync_log
+        (description, entity_id, entity_type, error_message, operation_time, operation_type, performed_by, source_database, status, sync_duration) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        t_sync_log
+        (description, entity_id, entity_type, error_message, operation_time, operation_type, performed_by, source_database, status, sync_duration) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
